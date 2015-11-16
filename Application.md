@@ -4,26 +4,26 @@ o2Engine/Sources/Application/Application.h
 Класс `Application `представляет собой синглтон и обеспечивает запуск и работу приложения. Так же функционал позволяет обрабатывать сообщения системы, реагировать на изменения приложения и производить различные настройки. Application является своего рода входной точкой приложения. Чтобы начать работу с о2 разработчику необходимо создать экземпляр класса и вызвать метод `Launch()`. Так же разработчик может определить свой класс приложения, унаследованный от `Application`, и переопределить интересующие его методы.
 
 **Пример создания приложения:**
+```C++
+#include "O2.h"
 
-	#include "O2.h"
-	
-	using namespace o2;
-	INITIALIZE_O2;
-	
-	int main()
-	{
-		MAIN_O2;
-	
-		Ptr<Application> app = mnew Application();
-		app.SetupAsRoot();
-		app->Launch();
-		app.Release();
-	
-		o2Memory.CollectGarbage();
-	
-		return 0;
-	}
+using namespace o2;
+INITIALIZE_O2;
 
+int main()
+{
+	MAIN_O2;
+
+	Ptr<Application> app = mnew Application();
+	app.SetupAsRoot();
+	app->Launch();
+	app.Release();
+
+	o2Memory.CollectGarbage();
+
+	return 0;
+}
+```
 ### Цикл обновления
 После создания и запуска приложения начинается цикл обновления приложения. Этот цикл прерывается только про завершении работы приложения. Цикл состоит из обновления систем о2, обновления и рендеринга кадра. Временной промежуток между кадрами регулируется в заданных пределах, что позволяет избежать чрезмерно малых или больших временных промежутков.
 
@@ -299,3 +299,22 @@ o2Engine/Sources/Application/Application.h
 `void InitializeProperties();`
 
 Инициализирует все Property.
+
+***
+### Примеры использования
+```C++
+#include "O2.h"
+
+using namespace o2;
+INITIALIZE_O2;
+
+class EditorApplication: public Application
+{
+protected:
+	// Called on updating
+	virtual void OnUpdate(float dt);
+
+	// Called on drawing
+	virtual void OnDraw();
+};
+```
