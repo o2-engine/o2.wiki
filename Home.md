@@ -1,3 +1,8 @@
+o2Engine/Sources/Application/Application.h
+
+Назначение:
+Создание, изменение приложения и обработка сообщений.
+
     // -----------
     // Application
     // -----------
