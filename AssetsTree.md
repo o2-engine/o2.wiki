@@ -95,11 +95,19 @@
 Удаляет ассет из дерева и уничтожает ноду при необходимости (`release`).
 
 ***
-
 `void Clear();`
 
 Очищает содержимое дерева.
 
 ***
 
+## Приватные методы
 
+`void LoadFolder(FolderInfo& folder, Ptr<AssetNode> parentAsset);`
+
+Загружает информацию об ассетах в папке, рекурсивно запускается в подпапках.
+***
+
+`Ptr<AssetNode> LoadAsset(const String& path, Ptr<AssetNode> parent, const TimeStamp& time);`
+
+Загружает информацию об ассете по заданному пути.
