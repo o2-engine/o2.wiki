@@ -10,7 +10,7 @@
 * [Приложение](https://github.com/zenkovich/o2/wiki/Application)
 * [Ассеты](https://github.com/zenkovich/o2/wiki/Assets)
     * [Менеджер ассетов: Assets](https://github.com/zenkovich/o2/wiki/class-Assets)
-    * [Ассет инфо: AssetInfo]()
+    * [Ассет инфо: AssetInfo](https://github.com/zenkovich/o2/wiki/AssetInfo)
     * [Дерево ассетов: AssetsTree]()
     * [Сборщик ассетов: AssetsBuilder]()
            * [Конверторы: IAssetConvertor]()
