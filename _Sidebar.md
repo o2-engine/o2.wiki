@@ -1,6 +1,6 @@
 [Главная](https://github.com/zenkovich/o2/wiki)
 
-* [Установка]()
+* [Установка](https://github.com/zenkovich/o2/wiki/Installation)
 * [Создание нового проекта]()
 * [Начало работы]()
 * [Архитектура](https://github.com/zenkovich/o2/wiki/Architecture)
