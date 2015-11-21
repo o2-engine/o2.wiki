@@ -12,7 +12,7 @@
     * [Менеджер ассетов: Assets](https://github.com/zenkovich/o2/wiki/class-Assets)
     * [Ассет инфо: AssetInfo](https://github.com/zenkovich/o2/wiki/AssetInfo)
     * [Дерево ассетов: AssetsTree](https://github.com/zenkovich/o2/wiki/AssetsTree)
-    * [Сборщик ассетов: AssetsBuilder]()
+    * [Сборщик ассетов: AssetsBuilder](https://github.com/zenkovich/o2/wiki/Assets-builder)
            * [Конверторы: IAssetConvertor]()
            * [Конвертор атласов: AtlasAssetConvertor]()
     * [Виды ассетов]()
