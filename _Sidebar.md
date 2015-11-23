@@ -14,7 +14,7 @@
     * [Дерево ассетов: AssetsTree](https://github.com/zenkovich/o2/wiki/AssetsTree)
     * [Сборщик ассетов: AssetsBuilder](https://github.com/zenkovich/o2/wiki/Assets-builder)
            * [Конверторы: IAssetConvertor](https://github.com/zenkovich/o2/wiki/Assets-Convertors)
-           * [Конвертор атласов: AtlasAssetConvertor]()
+           * [Конвертор атласов: AtlasAssetConvertor](https://github.com/zenkovich/o2/wiki/Atlas-Asset-Convertor)
     * [Виды ассетов]()
            * [Базовый интерфейс ассета: Asset]()
            * [Папка: FolderAsset]()
