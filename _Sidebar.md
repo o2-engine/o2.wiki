@@ -16,7 +16,7 @@
            * [Конверторы: IAssetConvertor](https://github.com/zenkovich/o2/wiki/Assets-Convertors)
            * [Конвертор атласов: AtlasAssetConvertor](https://github.com/zenkovich/o2/wiki/Atlas-Asset-Convertor)
     * [Виды ассетов](https://github.com/zenkovich/o2/wiki/Assets-types)
-           * [Базовый интерфейс ассета: Asset]()
+           * [Базовый интерфейс ассета: Asset](https://github.com/zenkovich/o2/wiki/class-Asset)
            * [Папка: FolderAsset]()
            * [Бинарный файл: BinaryAsset]()
            * [Изображение: ImageAsset]()
