@@ -7,7 +7,7 @@
 * [Управление памятью](https://github.com/zenkovich/o2/wiki/Memory-management)
 * [Рефлексия](https://github.com/zenkovich/o2/wiki/Reflection) 
 * [Делегаты](https://github.com/zenkovich/o2/wiki/Delegates)
-* [Приложение](https://github.com/zenkovich/o2/wiki/Application)
+* [Приложение](https://github.com/zenkovich/o2/wiki/class-Application)
 * [Ассеты](https://github.com/zenkovich/o2/wiki/Assets)
     * [Менеджер ассетов: Assets](https://github.com/zenkovich/o2/wiki/class-Assets)
     * [Информация ассета: AssetInfo](https://github.com/zenkovich/o2/wiki/AssetInfo)
