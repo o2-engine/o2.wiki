@@ -52,7 +52,7 @@
 
 ***
 
-## Методы
+### Методы
 
 `void BuildTree(const String& path);`
 
@@ -101,7 +101,7 @@
 
 ***
 
-## Приватные методы
+### Приватные методы
 
 `void LoadFolder(FolderInfo& folder, Ptr<AssetNode> parentAsset);`
 
