@@ -3,7 +3,6 @@
 * [Установка](https://github.com/zenkovich/o2/wiki/Installation)
 * [Начало работы](https://github.com/zenkovich/o2/wiki/Beginning)
 * [Архитектура](https://github.com/zenkovich/o2/wiki/Architecture)
-* [Управление памятью](https://github.com/zenkovich/o2/wiki/Memory-management)
 * [Рефлексия](https://github.com/zenkovich/o2/wiki/Reflection) 
 * [Делегаты](https://github.com/zenkovich/o2/wiki/Delegates)
 * [Приложение](https://github.com/zenkovich/o2/wiki/class-Application)
