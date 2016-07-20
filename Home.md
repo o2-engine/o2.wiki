@@ -6,5 +6,5 @@
 - [Начало работы](https://github.com/zenkovich/o2/wiki/Beginning)  
 - [Туториалы](https://github.com/zenkovich/o2/wiki/Tutorials)  
 - [Редактор]()  
-- [Архитектура]()  
+- [Фреймворк]()  
 - [Перечень классов и функций]()  
