@@ -24,4 +24,4 @@
 
 [Туториалы](https://github.com/zenkovich/o2/wiki/Tutorials)  
 [Основы редактора]()  
-[Архитектура o2]()  
+[Архитектура o2](https://github.com/zenkovich/o2/wiki/Architecture)  
