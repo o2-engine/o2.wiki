@@ -36,7 +36,7 @@
   * [Отладка]()  
   * [Экспорт проекта]()
 * [Фреймворк](https://github.com/zenkovich/o2/wiki/Framework)
-  * [Архитектура]()  
+  * [Архитектура](https://github.com/zenkovich/o2/wiki/Architecture)  
   * [Рефлексия]()   
   * [Ассеты]()  
   * [Приложение]()  
