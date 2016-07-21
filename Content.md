@@ -37,7 +37,7 @@
 * [Фреймворк](https://github.com/zenkovich/o2/wiki/Framework)
   * [Архитектура](https://github.com/zenkovich/o2/wiki/Architecture)  
   * [Рефлексия](https://github.com/zenkovich/o2/wiki/Reflection)   
-  * [Ассеты]()  
+  * [Ассеты](https://github.com/zenkovich/o2/wiki/Assets)  
   * [Приложение]()  
   * [Устройства ввода]()  
   * [Обработка сообщений]()  
