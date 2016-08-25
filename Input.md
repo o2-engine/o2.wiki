@@ -4,6 +4,8 @@
 ## Курсоры
 Вне зависимости от платформы работа с мышкой или касаниями происходит через курсоры. При работе с мышкой у нас всегда один курсор, который может быть нажат либо нет. В случае с тач-скринами на каждый тач определяется отдельным курсором. 
 
+###Макрос доступа к синглтону: `o2Input`
+
 ### Свойства
 ```C++
 Getter<bool> cursorPressed;    
@@ -239,7 +241,83 @@ void Update(float dt);
 ``` 
 Обновляет состояния устройств ввода.
 
-###Приватные поля
+### Описание курсора `struct Cursor`
+```C++
+Vec2F position;    
+``` 
+Текущая позиция курсора в экранных координатах.
+
+*** 
+```C++
+Vec2F delta;    
+``` 
+Перемещение указателя между предыдущими кадрами.
+
+*** 
+```C++      
+CursorId id;    
+``` 
+Уникальный индекс курсора.
+
+*** 
+```C++       
+float pressedTime;    
+``` 
+Время, в течение которого нажат курсор.
+
+*** 
+```C++ 
+bool isPressed;    
+``` 
+Нажат ли курсор. Используется для мышки. На тач-скринах эта переменная не может быть `false`.
+
+*** 
+```C++ 
+Cursor(const Vec2F& position = Vec2F(), CursorId id = 0);    
+``` 
+Конструктор по умолчанию.
+
+*** 
+```C++
+bool operator==(const Cursor& other);    
+``` 
+Оператор сравнения.
+
+***
+### Описание состояния клавиши `struct Key`
+
+```C++
+KeyboardKey keyCode;    
+``` 
+Ключ клавиши.
+
+*** 
+```C++ 
+float pressedTime;    
+``` 
+Время, в течение которого клавиша нажата.
+
+*** 
+```C++ 
+Key(KeyboardKey key = 0);    
+``` 
+Конструктор по умолчанию.
+
+*** 
+```C++
+bool operator==(const Key& other) const;    
+``` 
+Оператор сравнения.
+
+*** 
+```C++
+bool operator==(KeyboardKey key) const;    
+``` 
+Оператор сравнения.
+
+*** 
+
+###Приватные поля класса `Input`
 *** 
 ```C++
 KeysVec mPressedKeys;    
@@ -305,161 +383,85 @@ void KeyReleased(KeyboardKey key);
 ```C++
 int CursorPressed(const Vec2F& pos);    
 ``` 
-your text
+Вызывается когда курсор был нажат в точке `pos`, возвращает индекс курсора.
 
 *** 
 ```C++
 void SetCursorPos(const Vec2F& pos, CursorId id = 0);    
 ``` 
-your text
+Вызывается при смене позиции курсора на `pos` для курсора с индексом `id`.
 
 *** 
 ```C++
 void CursorReleased(CursorId id = 0);    
 ``` 
-your text
+Вызывается когда курсор с индексом `id` был отпущен.
 
 *** 
 ```C++
 void AltCursorPressed(const Vec2F& pos);    
 ``` 
-your text
+Вызывается когда правая кнопка мыши была нажата.
 
 *** 
 ```C++
 void AltCursorReleased();    
 ``` 
-your text
+Вызывается когда правая кнопка мыши была отпущена.
 
 *** 
 ```C++
 void Alt2CursorPressed(const Vec2F& pos);    
 ``` 
-your text
+Вызывается когда средняя кнопка мыши была нажата.
 
 *** 
 ```C++
 void Alt2CursorReleased();    
 ``` 
-your text
+Вызывается когда средняя кнопка мыши была отпущена.
 
 *** 
 ```C++
 void SetMouseWheelDelta(float delta);    
 ``` 
-your text
+Вызывается при изменении прокрутки колесика мышки.
 
 *** 
 ```C++
 bool IsMainCursorPressed();    
 ``` 
-your text
+Возвращает был ли нажат основной курсор в течение текущего кадра.
 
 *** 
 ```C++
 bool IsMainCursorDown();    
 ``` 
-your text
+Возвращает нажат ли основной курсо.
 
 *** 
 ```C++
 bool IsMainCursorReleased();    
 ``` 
-your text
+Возвращает был ли отпущен основной курсор в течение текущего кадра.
 
 *** 
 ```C++
 Vec2F GetMainCursorPos();    
 ``` 
-your text
+Возвращает позицию основного курсора в экранных координатах.
 
 *** 
 ```C++
 Vec2F GetMainCursorDelta();    
 ``` 
-your text
+Возвращает перемещение основного указателя между предыдущими кадрами.
 
 *** 
 ```C++
 void InitializeProperties();    
 ``` 
-your text
+Инициализирует свойства
 
-*** 
-
-### Описание курсора `struct Cursor`
-
-```C++
-Vec2F position;    
-``` 
-your text
-
-*** 
-```C++
-Vec2F delta;    
-``` 
-your text
-
-*** 
-```C++      
-CursorId id;    
-``` 
-your text
-
-*** 
-```C++       
-float pressedTime;    
-``` 
-your text
-
-*** 
-```C++ 
-bool isPressed;    
-``` 
-your text
-
-*** 
-```C++ 
-Cursor(const Vec2F& position = Vec2F(), CursorId id = 0);    
-``` 
-your text
-
-*** 
-```C++
-bool operator==(const Cursor& other);    
-``` 
-your text
-
-***
-### Описание состояния клавиши `struct Key`
-
-```C++
-KeyboardKey keyCode;    
-``` 
-your text
-
-*** 
-```C++ 
-float pressedTime;    
-``` 
-your text
-
-*** 
-```C++ 
-Key(KeyboardKey key = 0);    
-``` 
-your text
-
-*** 
-```C++
-bool operator==(const Key& other) const;    
-``` 
-your text
-
-*** 
-```C++
-bool operator==(KeyboardKey key) const;    
-``` 
-your text
-
-*** 
+###Как это работает
+Модуль приложения при создании инициализирует модуль `Input`. Далее модуль приложения вызывает необходимые функции в `Input` при изменении состояния устройств ввода. Например, при нажатии курсора вызывается `int CursorPressed(const Vec2F& pos);`, аналогично для клавиш. Так же каждый кадр приложение обновляет `Input` вызывая `Update(time);`, которая обновляет время нажатия клавиш и курсоров.
