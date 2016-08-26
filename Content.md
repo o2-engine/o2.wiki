@@ -39,7 +39,7 @@
   * [Рефлексия](https://github.com/zenkovich/o2/wiki/Reflection)   
   * [Ассеты](https://github.com/zenkovich/o2/wiki/Assets)  
   * [Приложение](https://github.com/zenkovich/o2/wiki/Application)  
-  * [Устройства ввода]()  
+  * [Устройства ввода](https://github.com/zenkovich/o2/wiki/Input)  
   * [Обработка сообщений]()  
     * [Курсор, касание]()  
     * [Клавиатура]()  
